@@ -31,7 +31,7 @@ import learned2 as L
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 WIN = os.path.join(ROOT, "data", "windows")
-RES = os.path.join(ROOT, "results_v2")
+RES = os.path.join(ROOT, "results")
 os.makedirs(RES, exist_ok=True)
 
 ALL_METHODS = ["ista", "fista", "omp", "ksvd_omp", "bsbl",

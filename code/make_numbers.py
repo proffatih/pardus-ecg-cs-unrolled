@@ -13,8 +13,8 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CV_FILE = os.environ.get("CV_FILE", "cv_metrics.csv")
-RES = os.path.join(ROOT, "results_v2")
-OUT = os.path.join(ROOT, "resubmission", "manuscript", "numbers.tex")
+RES = os.path.join(ROOT, "results")
+OUT = os.path.join(ROOT, "manuscript", "numbers.tex")
 
 LEARNED = "istanet"
 

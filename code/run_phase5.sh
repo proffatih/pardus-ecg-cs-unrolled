@@ -13,7 +13,7 @@
 # repeated (their only randomness, Phi, is covered by the matrix-family study).
 set -u
 cd "$(dirname "$0")"
-export RUN_OUT=/home/pardus/papers_runs/0027
+export RUN_OUT="${RUN_OUT:-$(cd "$(dirname "$0")/.." && pwd)/runs}"
 export BSBL_GPU=1
 LOG=$RUN_OUT/run_phase5.log
 mkdir -p "$RUN_OUT"

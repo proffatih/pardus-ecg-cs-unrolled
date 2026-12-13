@@ -28,7 +28,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 WIN = os.path.join(ROOT, "data", "windows")
 PTB = os.path.join(ROOT, "data", "ptbdb")
-RES = os.path.join(ROOT, "results_v2")
+RES = os.path.join(ROOT, "results")
 os.makedirs(RES, exist_ok=True)
 DEV = "cuda" if torch.cuda.is_available() else "cpu"
 

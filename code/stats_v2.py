@@ -18,7 +18,7 @@ from scipy.stats import wilcoxon
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CV_FILE = os.environ.get("CV_FILE", "cv_metrics.csv")
-RES = os.path.join(os.path.dirname(HERE), "results_v2")
+RES = os.path.join(os.path.dirname(HERE), "results")
 
 NICE = {"ista": "ISTA ($\\ell_1$, wavelet)", "fista": "FISTA ($\\ell_1$, wavelet)",
         "omp": "OMP (wavelet)", "ksvd_omp": "K-SVD + OMP~\\cite{aharon2006ksvd}",

@@ -37,8 +37,8 @@ from run_cv3 import reconstruct_all, CLASSICAL, LEARNED
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 WIN = os.path.join(ROOT, "data", "windows")
-RES = os.environ.get("RUN_OUT", "/home/pardus/papers_runs/0027")
-MOD = os.environ.get("RUN_MODELS", os.path.join(ROOT, "models_v2"))
+RES = os.environ.get("RUN_OUT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "runs"))
+MOD = os.environ.get("RUN_MODELS", os.path.join(ROOT, "models"))
 DEV = "cuda" if torch.cuda.is_available() else "cpu"
 
 PR_OFF = int(0.08 * FS)      # 80 ms before the fiducial point -> PR baseline

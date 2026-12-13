@@ -22,7 +22,7 @@ import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-RES = os.path.join(ROOT, "results_v2")
+RES = os.path.join(ROOT, "results")
 OUT = os.path.join(ROOT, "resubmission", "manuscript", "supplement_body.tex")
 
 NICE = {"ista": "ISTA", "fista": "FISTA", "omp": "OMP", "ksvd_omp": "K-SVD+OMP",

@@ -9,7 +9,7 @@ import os
 import pandas as pd
 
 RES = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                   "results_v2")
+                   "results")
 CLASSICAL = {"ista", "fista", "omp", "ksvd_omp", "bsbl"}
 LEARNED = {"istanet", "hua", "dilated"}
 

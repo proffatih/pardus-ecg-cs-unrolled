@@ -16,7 +16,7 @@ import pandas as pd
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CV_FILE = os.environ.get("CV_FILE", "cv_metrics.csv")
-RES = os.path.join(ROOT, "results_v2")
+RES = os.path.join(ROOT, "results")
 SUB = os.path.join(ROOT, "resubmission", "manuscript")
 os.makedirs(SUB, exist_ok=True)
 

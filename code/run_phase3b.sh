@@ -7,7 +7,7 @@
 # loaded.  Outputs go to $RUN_OUT, which is outside the git working tree.
 set -u
 cd "$(dirname "$0")"
-export RUN_OUT=/home/pardus/papers_runs/0027
+export RUN_OUT="${RUN_OUT:-$(cd "$(dirname "$0")/.." && pwd)/runs}"
 LOG=$RUN_OUT/run_phase3b.log
 mkdir -p "$RUN_OUT"
 echo "=== PHASE3B START $(date -Is) ===" | tee -a "$LOG"

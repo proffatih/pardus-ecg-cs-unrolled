@@ -40,8 +40,8 @@ WIN = os.path.join(ROOT, "data", "windows")
 # triggered from another machine replaces tracked files, which detaches the
 # inode a long-running job is writing to and silently discards everything it
 # writes afterwards (this cost folds 1-4 of the first phase-3 run).
-RES = os.environ.get("RUN_OUT", "/home/pardus/papers_runs/0027")
-MOD = os.environ.get("RUN_MODELS", os.path.join(ROOT, "models_v2"))
+RES = os.environ.get("RUN_OUT", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "runs"))
+MOD = os.environ.get("RUN_MODELS", os.path.join(ROOT, "models"))
 os.makedirs(RES, exist_ok=True)
 os.makedirs(MOD, exist_ok=True)
 
